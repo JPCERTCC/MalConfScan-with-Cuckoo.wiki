@@ -1,5 +1,5 @@
 ## Add new Volatility plugin into Cuckoo Sandbox 
-To integrate the Volatility plugin into Cuckoo Sandbox, you need to add and modify some files in Cuckoo Sandbox.
+Integrate the Volatility plugin into Cuckoo Sandbox, you need to add and modify some files in Cuckoo Sandbox.
 
 ### Change basic configurations
 Modify the following files to be able to configure the new plugin.
