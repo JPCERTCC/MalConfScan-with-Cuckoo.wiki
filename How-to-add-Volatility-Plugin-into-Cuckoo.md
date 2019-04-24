@@ -9,12 +9,12 @@ Modify the following files to be able to configure the new plugin.
   - $CUCKOO/cuckoo/private/cwd/conf/memory.conf
 
 ### Add new function to process memory dump
-Modify the following file to define the MalConfScan function.
+Modify the following file to define the new volatility plugin function.
 
   - $CUCKOO/cuckoo/processing/memory.py
 
 ### Add new web interface to report the result
-Modify the following file to show the MalConfScan report into memory analysis page.
+Modify the following file to show the new plugin's report into memory analysis page.
 
   - $CUCKOO/cuckoo/web/templates/analysis/pages/memory/index.html
 
