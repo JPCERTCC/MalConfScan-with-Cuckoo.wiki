@@ -1,5 +1,5 @@
 # MalConfScan-with-Cuckoo wiki
- **MalConfScan-with-Cuckoo** is a [Cuckoo Sandbox](https://cuckoosandbox.org/) plugin extracts configuration data of known malware. Cuckoo Sandbox is an open-source automated malware analysis system. This plugin searches for known malware in the sandbox's memory images and dumps the configuration data. This plugin integrates [MalConfScan](https://github.com/JPCERTCC/MalConfScan) into your Cuckoo Sandbox and analyze the memory dump in each analysis session. Before activating the plugin, you need to install  [Volatility](https://github.com/volatilityfoundation/volatility), [Yara](http://virustotal.github.io/yara/) and, MalConfScan to your Cuckoo server.
+ **MalConfScan-with-Cuckoo** is a [Cuckoo Sandbox](https://cuckoosandbox.org/) plugin extracts configuration data of known malware. Cuckoo Sandbox is an open-source automated malware analysis system. This plugin searches for known malware in the sandbox's memory images and dumps the configuration data. This plugin integrates [MalConfScan](https://github.com/JPCERTCC/MalConfScan) into your Cuckoo Sandbox and analyzes the memory dump in each analysis session. Before activating the plugin, you need to install  [Volatility](https://github.com/volatilityfoundation/volatility), [Yara](http://virustotal.github.io/yara/) and, MalConfScan to your Cuckoo server.
 
 ## Screenshot
 
@@ -34,6 +34,7 @@
   - [x] NodeRAT (https://blogs.jpcert.or.jp/ja/2019/02/tick-activity.html)
   - [x] njRAT
   - [x] TrickBot
+  - [x] Remcos
   - [ ] Pony
 
 ## Manual
