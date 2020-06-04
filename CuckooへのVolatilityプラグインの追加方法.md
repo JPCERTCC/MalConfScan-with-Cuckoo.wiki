@@ -22,4 +22,4 @@ CuckooにVolatilityプラグインを追加するには、いくつかのファ�
 以下のファイルを作成し、追加したいプラグインのレポートを描画するHTMLを作成します。
   - $CUCKOO/cuckoo/web/templates/analysis/pages/memory/_[set_plugin_name_here].html
 
-__MalConfScan-with-Cuckooでは、 [malconfscan.patch](https://github.com/JPCERTCC/MalConfScan-with-Cuckoo-private/blob/master/malconfscan.patch)を使うことで、Cuckooに上記のパッチを適用することができます。__
+__MalConfScan-with-Cuckooでは、 [malconfscan.patch](https://github.com/JPCERTCC/MalConfScan-with-Cuckoo/blob/master/malconfscan.patch)を使うことで、Cuckooに上記のパッチを適用することができます。__
